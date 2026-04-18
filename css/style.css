@@ -1,0 +1,330 @@
+/* NAVBAR */
+.navbar-custom {
+  background-color: #ffe3e3;
+  height: 96px;
+}
+.logo-img {
+  width: 164px;
+  height: 32px;
+}
+.menu-items {
+  display: flex;
+  gap: 40px;
+}
+.Active {
+  color: #806CCB !important;
+  text-decoration: underline !important;
+}
+.menu-items .nav-link {
+  font-family: "Noto Sans", sans-serif;
+  font-weight: 500;
+  color: #000;
+}
+.contact-btn {
+  font-family: "Noto Sans", sans-serif !important;
+  background-color: #fc9b9b !important;
+  padding: 16px 32px !important;
+  border-radius: 16px !important;
+  border: none !important;
+  box-shadow: 13px 9px 38px -9px rgba(0, 0, 0, 0.1) !important;
+  color: #fff !important;
+  font-weight: 500 !important;
+}
+
+/* HERO */
+.hero-section {
+  background-color: #ffe3e3;
+  min-height: 928px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* LEFT */
+.hero-title {
+  position: relative;
+  font-family: "Vidaloka", serif;
+  font-size: 98px;
+  line-height: 120px;
+  color: #1a2232;
+  margin-bottom: 20px;
+  top: -107px;
+  z-index: 4;
+}
+.hero-desc {
+  font-family: "Noto Sans", sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  color: #525252;
+  position: relative;
+  max-width: 346px;
+  height: 72px;
+  top: 419px;
+}
+
+/* BUTTON */
+.hero-btn{
+  position: relative;
+  border: none;
+  background: none;
+  top: 322px;
+  left: 416px;
+
+}
+
+.hero-btn, h5 {
+  font-family: "Vidaloka", serif;
+  font-size: 28px !important;
+  color: #1A2232 !important;
+  letter-spacing: -2%;
+}
+.btn-outline {
+  width: 251px;
+  transform: rotate(-6deg);
+}
+.hero-btn span {
+  position: relative;
+  top: -59px;
+  transform: translate(-50%, -50%);
+}
+
+/* RIGHT */
+.hero-right {
+  display: flex;
+  justify-content: center;
+}
+
+/* BLOBS */
+.blob-wrapper {
+  position: relative;
+  width: 500px;
+}
+
+.blob-light {
+  position: absolute;
+  top: 16px;
+  left: -182px;
+  width: 795px;
+  z-index: 1;
+}
+
+.blob-dark {
+  position: absolute;
+  top: 25px;
+  left: -236px;
+  width: 795px;
+  z-index: 2;
+}
+
+.blob-main {
+  rotate: 0deg;
+  top: 52px;
+  left: -202px;
+  width: 757.36px;
+  position: relative;
+  z-index: 3;
+}
+
+/* PRODUCT CARD */
+.product-card {
+  position: absolute;
+  left: 120px;
+  top: 269px;
+  width: 309px;
+  height: 304px;
+  border: 1px solid #000;
+  border-radius: 200px 200px 10px 10px;
+}
+
+/* PRODUCT IMAGE */
+.product-img {
+  position: absolute;
+  top: 6px;
+  left: 146px;
+  transform: translateX(-50%);
+  width: 309px;
+  height: 291px;
+  border-radius: 200px 200px 10px 10px;
+}
+
+.product-info {
+  width: 309px;
+  height: 72px;
+  position: relative;
+  font-family: 'Vidaloka', serif;
+  top: 312px;
+}
+
+/* TOP ROW */
+.product-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* TITLE */
+.product-title {
+  font-size: 28px;
+  color: #1A2232;
+  margin: 0;
+}
+
+/* PRICE */
+.product-price {
+  font-size: 38px;
+  color: #8C7AE6; /* purple tone */
+}
+
+/* RATING */
+.product-rating {
+  width: 146px;
+  height: 24px;
+}
+
+/* STARS */
+.star {
+  position: absolute;
+}
+.star-dark {
+  top: 7px;
+  right: 20px;
+  width: 49px;
+}
+.star-dark-right {
+  bottom: 116px;
+  right: 600px;
+  width: 49px;
+}
+.star-light-left {
+  bottom: 72px;
+  left: -119px;
+  width: 251px;
+}
+
+.star-light-right {
+  bottom: 29px;
+  right: 336px;
+}
+
+/* VERTICAL TEXT */
+.vertical-text {
+  font-size: 50px;
+  position: absolute;
+  right: -196px;
+  top: 129px;
+  transform: rotate(-90deg) translateY(-50%);
+  font-family: "Vidaloka", serif;
+  color: #1a2232;
+  font-weight: 400;
+  letter-spacing: -2%;
+}
+
+/* Marquee Strip */
+
+.marquee {
+  overflow: hidden;
+  background: #f5f1ed;
+  padding: 20px 0;
+  border-top: 1px solid #1A2232;
+  border-bottom: 1px solid #1A2232;
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+}
+
+.marquee-group {
+  display: flex;
+  gap: 24px;
+  flex-shrink: 0;
+  align-items: center;
+}
+
+.marquee-group span {
+  font-family: 'Vidaloka', serif;
+  font-size: 32px;
+  color: #1A2232;
+  white-space: nowrap;
+}
+
+.marquee-star {
+  color: #8C7AE6 !important;
+  font-size: 28px;
+}
+
+
+/* SERVICE */
+
+.services-section {
+  overflow: hidden;
+  background: #FC9B9B;
+  padding: 91px 0;
+  position: relative;
+}
+
+/* TITLE */
+.services-title {
+  position: relative;
+  font-family: 'Vidaloka', serif;
+  font-size: 75px;
+  color: #1A2232;
+  z-index: 3;
+}
+
+/* CARD */
+.service-card {
+  position: relative;
+  background: #E9E3DC;
+  border-radius: 20px;
+  padding: 40px 25px;
+  text-align: center;
+  transition: 0.3s;
+  z-index: 3;
+}
+
+.service-pink-left {
+  width: 223px;
+  top: 124px;
+  left: 426px;
+  z-index: 1;
+}
+
+.service-light-right {
+  width: 223px;
+  bottom: -5px;
+  right: 0px;
+  z-index: 1;
+
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+}
+
+/* ICON */
+.icon-circle {
+  width: 96px;
+  height: 96px;
+  background: #7E6BC4;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+}
+
+.icon-circle img {
+  width: 56px;
+}
+
+/* TEXT */
+.service-card h4 {
+  font-family: 'Vidaloka', serif;
+  font-size: 28px !important;
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  color: #525252;
+}
